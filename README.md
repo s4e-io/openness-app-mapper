@@ -1,5 +1,7 @@
 # openness-app-mapper
 
+> Part of **[openness](https://github.com/s4e-io/openness)**, the open source vulnerability scanner for Windows and Linux servers. Start there for the overview and the install script, and star that repository to follow the project.
+
 The application catalog of Openness Vulnerability Scanner. Windows has no package database, and the names in Installed apps ("7-Zip 24.08 (x64)", "Mozilla Firefox (x64 en-US)") rarely match the product names NVD uses. This file maps installed Windows applications to NVD products and carries the CVEs that affect each version, so a scanner can report them.
 
 ## Download
